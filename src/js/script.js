@@ -1,7 +1,9 @@
 'use strict';
 
 window.addEventListener('DOMContentLoaded', () => {
-    const deadLine = '2026-01-01T00:00:00';
+
+    const now = new Date();
+    const deadLine = `${now.getFullYear() + 1}-01-01T00:00:00`;
 
     function getTimeRemaining(endtime) {
         const t = Date.parse(endtime) - Date.parse(new Date());
