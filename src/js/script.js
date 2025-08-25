@@ -35,6 +35,7 @@ window.addEventListener('DOMContentLoaded', () => {
         const minutes = clock.querySelector('#minutes');
         const seconds = clock.querySelector('#seconds');
 
+        let timeInterval;
         updateClock();
 
         function updateClock() {
@@ -44,10 +45,10 @@ window.addEventListener('DOMContentLoaded', () => {
             hours.innerHTML = getZero(t.hours);
             minutes.innerHTML = getZero(t.minutes);
             seconds.innerHTML = getZero(t.seconds);
-            timeinterval = setInterval(updateClock, 1000);
+            timeInterval = setInterval(updateClock, 1000);
 
             if (t.total <= 0) {
-                clearInterval(timeinterval);
+                clearInterval(timeInterval);
             }
         }
 
